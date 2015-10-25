@@ -15,7 +15,7 @@ When help window is first open in a Netbeans RCP application, a content viewer c
 
 # Screenshot #
 
-[![](http://wiki.swingbox-javahelp-viewer.googlecode.com/git/screenshot_swingbox_javahelp_small.png)](https://code.google.com/p/swingbox-javahelp-viewer/wiki/ScreenshotPage)
+[![](https://github.com/mantlik/swingbox-javahelp-viewer/blob/wiki/screenshot_swingbox_javahelp_small.png?raw=true)](https://github.com/mantlik/swingbox-javahelp-viewer/wiki/ScreenshotPage)
 
 Netbeans IDE help with swingbox-javahelp-viewer plugin installed. Presentation of highlighted search results.
 
